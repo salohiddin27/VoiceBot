@@ -99,3 +99,4 @@ dist
 .pnp.*
 docs/_book
 test/
+.env.py
